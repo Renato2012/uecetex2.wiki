@@ -1,4 +1,4 @@
-## Erro após fazer a importação do template no Overleaf
+# Erro após fazer a importação do template no Overleaf
 Após a importação do template no Overleaf, você irá se deparar com o seguinte erro em seu projeto.
 
 ![error-wrong-main](https://github.com/Renato2012/uecetex2/assets/9983708/aa4f76cb-a125-4442-a8c9-75a793dee822)
