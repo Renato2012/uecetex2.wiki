@@ -8,7 +8,7 @@ Patch para inclusão do campo **Campus** no template LaTeX **ueceTeX2**, mantend
 
 ### 1. Arquivo de Patch
 Garanta que o código do patch está salvo em:
-📁 [lib/uecetex2-campus-patch.sty](https://github.com/Renato2012/uecetex2/wiki/_new#-c%C3%B3digo-do-patch-uecetex2-campus-patchsty)
+📁 [lib/uecetex2-campus-patch.sty](https://github.com/Renato2012/uecetex2/wiki/Customizar-template-uecetex2-com-o-campo-Campus#-c%C3%B3digo-do-patch-uecetex2-campus-patchsty)
 
 ### 2. Ativação no Preâmbulo
 No arquivo `preambulo.tex`, adicione a linha do patch **imediatamente após** o template original:
